@@ -1,0 +1,20 @@
+Goal:
+- enable remote deployment
+- deploy the first version with imported data
+
+Help Content
+Windows Server 2012 R2 with SQL Server
+Enable Web Server
+Enable ASP.NET
+	• ASP.NET 
+	• .NET Extensibility 
+	• Request Filtering 
+	• ISAPI 
+	• ISAPI Extensions 
+	
+	来自 <https://technet.microsoft.com/en-us/library/cc731252(v=ws.10).aspx> 
+
+Edit %windir%\system32\inetsrv\config\applicationHost.config
+Change All Deny to Allow
+来自 <http://www.iis.net/learn/get-started/planning-for-security/how-to-use-locking-in-iis-configuration> 
+Edit web.config for databases connection string 
